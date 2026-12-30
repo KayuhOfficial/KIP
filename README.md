@@ -1,2 +1,0 @@
-# KIP
-Umar Is Power
